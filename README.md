@@ -2,8 +2,6 @@
 
 Software Engineer building and investigating software systems.
 
-Creator of Payload Journey LAB, HORA.city, and Human Here, developing real-world software applications, engineering methods, and artifacts for evidence-based software system investigation.
-
 Current work
 
 * Payload Journey LAB - software system investigation lab developing Payload Journey, USMT, Reverse Payload Journey, Track to Origin, Trace Engineering and evidence-based investigation practices
@@ -15,11 +13,7 @@ Engineering focus
 
 Software System Investigation · System Design · State Machines · Domain Modeling · Evidence-Based Debugging · Full-Stack Engineering · Real-Time Applications · AI-Assisted Engineering
 
-Building with
-
-TypeScript · React · Next.js · JavaScript · Node.js · MongoDB
-
-Current engineering principle
+Engineering principle
 
 ### Follow the flow. Understand the system.
 
