@@ -9,7 +9,7 @@ Current work
 * HORA.city - real-time location-based software system and founding reference case for Payload Journey LAB investigations
 * Human Here - live video platform for short interactive sessions, featuring scheduling, session lifecycle management, real-time communication and full-stack web engineering
 
-Engineering focus: Software System Investigation · System Design · State Machines · Domain Modeling · Evidence-Based Debugging · Full-Stack Engineering · Real-Time Applications · AI-Assisted Engineering
+Engineering focus: Extreme Programming · Software System Investigation · System Design · State Machines · Domain Modeling · Evidence-Based Debugging · Full-Stack Engineering · Real-Time Applications · AI-Assisted Engineering
 
 Engineering principle: Follow the flow. Understand the system.
 
